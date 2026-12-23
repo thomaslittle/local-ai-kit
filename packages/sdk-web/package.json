@@ -9,7 +9,7 @@
   "exports": {".": {"types": "./dist/index.d.ts", "default": "./dist/index.js"}},
   "files": ["dist", "README.md"],
   "scripts": {"build": "tsc -p tsconfig.json"},
-  "devDependencies": {"typescript": "7.0.2"},
+  "devDependencies": {"typescript": "7.1.2"},
   "engines": {"node": ">=22.16"},
   "license": "MIT"
 }
